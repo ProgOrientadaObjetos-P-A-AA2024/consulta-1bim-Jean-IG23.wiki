@@ -1,4 +1,4 @@
-# CLASES Y COSNTRUCTORES
+# CLASES Y CONSTRUCTORES
 En programación, las "clases" son estructuras fundamentales de la programación orientada a objetos (POO). Una clase es un modelo que define las características y el comportamiento de un objeto. Imagina una clase como un plano o un molde para crear objetos. Define qué datos (llamados atributos) y qué funciones (llamadas métodos) tendrán los objetos de esa clase.
 
 Las clases permiten organizar y estructurar el código de manera más modular y reutilizable. Además, facilitan la abstracción y la encapsulación, lo que significa que puedes ocultar los detalles internos de cómo funciona una clase y solo interactuar con ella a través de sus métodos públicos. Esto hace que el código sea más fácil de entender, mantener y ampliar.
